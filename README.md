@@ -1,5 +1,5 @@
 <div align="center">
-AI-powered coding assistant — shipping with agents, not fingers.
+Shipping with agents, not keystrokes.
 </div>
 
 ---
